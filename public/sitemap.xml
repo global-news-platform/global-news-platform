@@ -132,7 +132,12 @@
     <changefreq>hourly</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion--1pgcio</loc>
+    <loc>https://thegloballens365.vercel.app/article/10-students-killed-over-100-injured-in-explosion-near-afghan-school--ilm7l9</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/30-die-in-myanmar-strikes-three-day-toll-rises-to-60--12dxsa</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -157,21 +162,6 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/adb-approves-468m-in-loans-to-boost-water-agriculture-management-in-kp-and-punja--13dzyl</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/afghan-school-rocked-by-deadly-blast--1xtfm7</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/afghanistan-explosion-kills-10-students-and-injures-more-than-100-official-says--1ju255</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://thegloballens365.vercel.app/article/afghanistan-school-blast-kills-7-students-injures-up-to-99--jh7f60</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
@@ -192,7 +182,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/ajk-prime-minister-unveils-development-drive-for-bagh--9mjciu</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/alcaraz-leads-spain-into-davis-cup-final-showdown-with-italy--10th6q</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/ambush-predators--c1aa9c</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -203,16 +203,6 @@
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/anime-legend-masaaki-yuasa-talks-time-bending-take-on-banana-yoshimoto-novel-in---koqfai</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/anthropic-chief-denies-wanting-humans-to-surrender-free-will-to-ai--louz5n</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/arafat-s-legend--1yutew</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -257,12 +247,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/australia-selector-bailey-denies-sandpapergate-cost-bancroft-test-recall--csxbsv</loc>
+    <loc>https://thegloballens365.vercel.app/article/aurangzeb-outlines-six-pillars-for-economic-stabilisation--1pvs0k</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/australian-wrestler-bronson-reed-dies-at-38--1fkxq5</loc>
+    <loc>https://thegloballens365.vercel.app/article/australia-s-labor-suffers-landslide-defeat-in-victoria-state-election--1w6din</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/australia-selector-bailey-denies-sandpapergate-cost-bancroft-test-recall--csxbsv</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -287,16 +282,6 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/beyond-our-means--oamlzd</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/bilawal-recalls-past-differences-between-ppp-and-pml-n-says-elders-learned-from---m19e9k</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://thegloballens365.vercel.app/article/binance-says-withdrawal-recovery-work-complete-after-6-3bn-crypto-heist--747rcz</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
@@ -307,17 +292,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/brentford-aim-for-special-things-after-ending-89-year-old-trafford-wait--1s4yo8</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://thegloballens365.vercel.app/article/building-tragedy--1t6tpl</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/burnham-says-uk-net-migration-now-under-sufficient-control--m1q2ab</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/call-from-space-pm-and-cdf-connect-with-pakistan-s-astronaut-in-orbit--jz3vn6</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -337,17 +322,12 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/cda-seals-fazl-s-islamabad-residence-after-foreign-owner-s-cnic-cancelled--1l3ap4</loc>
+    <loc>https://thegloballens365.vercel.app/article/car-imports-surge-amid-lack-of-clarity-on-auto-policy--n0pp5p</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/chelsea-eye-estevao-swap-with-barca-sunday-s-gossip--1fojst</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/chelsea-rocked-by-forest-in-premier-league-as-pressure-on-alonso-mounts--10aexu</loc>
+    <loc>https://thegloballens365.vercel.app/article/china-insists-on-reunification-after-taiwan-governing-party-s-poll-gains--1q16qa</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -372,22 +352,27 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/constitutional-liability--x32pkj</loc>
+    <loc>https://thegloballens365.vercel.app/article/costa-rica-bars-un-special-rapporteur-from-entering-country-for-award--1b15me</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/costa-rica-bars-un-rapporteur-on-palestinian-territories-from-entering-the-count--1n6fve</loc>
+    <loc>https://thegloballens365.vercel.app/article/danny-trejo-says-he-tried-to-depart-daily-wire-s-pro-ice-movie-but-they-said-no---1e5ou5</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/courts-yet-to-settle-if-men-can-be-prosecuted-over-marital-rape-report--15owr2</loc>
+    <loc>https://thegloballens365.vercel.app/article/david-fincher-says-the-further-mis-adventures-of-cliff-booth-could-be-his-last-m--1nlq52</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/death-toll-in-baloch-colony-building-collapse-rises-to-13-as-rescuers-recover-fo--1gf54v</loc>
+    <loc>https://thegloballens365.vercel.app/article/death-toll-in-baloch-colony-building-collapse-reaches-15-as-rescuers-recover-two--1tdetv</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/derby-day-arrives-as-liverpool-find-belief-again-with-iraola--qca9mq</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -397,12 +382,22 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/disinformation-can-t-be-fought-with-censorship-conference-told--6so7rj</loc>
+    <loc>https://thegloballens365.vercel.app/article/division-persists-in-sindh-assembly-over-demand-for-new-provinces--juujei</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/divisions-deepen-between-eu-member-states-after-tense-budget-summit--1llwtl</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/domestic-abuse-survivors-find-strength-through-boxing--1fol28</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/door-left-open-for-veteran-spinner-lyon-after-axing-for-new-zealand-tests--1y1qlh</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -427,17 +422,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/eight-killed-in-peruvian-military-helicopter-crash--fti16a</loc>
+    <loc>https://thegloballens365.vercel.app/article/earthquake-multiple-aftershocks-rattle-los-angeles-plane-forced-to-abort-landing--iz87vb</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations--e6sh1u</loc>
+    <loc>https://thegloballens365.vercel.app/article/eight-european-countries-call-on-palestinian-authority-to-hold-elections--1qvc8n</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/enemy-tv--pm386x</loc>
+    <loc>https://thegloballens365.vercel.app/article/electric-scooter-interrupts-polish-football-match--1mvh7b</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -457,12 +452,22 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/families-in-bajaur-complain-of-delay-in-boat-tragedy-probe--pwps0d</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/fazl-s-islamabad-residence-sealed--7uzi9p</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/floating-nature-islands-installed-in-parks-as-glasgow-games-legacy--gwbleb</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/former-minister-arrested-in-paraguay-s-latest-ueno-bank-failure-fallout--srqiys</loc>
+    <loc>https://thegloballens365.vercel.app/article/fourteen-found-dead-on-migrant-boat-off-spain-s-canary-islands--1k7x1s</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -482,6 +487,16 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/gb-miss-out-on-davis-cup-final-as-alcaraz-stars-for-spain--1yfemy</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/google-halts-illegal-construction-of-belgian-ai-data-centre--rzjes</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/gordon-ramsay-backed-hexclad-cookware-hosts-biggest-sale-of-the-year-for-black-f--r6o5c4</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
@@ -492,12 +507,7 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/govt-increases-wheat-import-ceiling-to-curb-price-increases--1rj164</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/govt-ppp-discuss-upcoming-parliament-session-and-potential-legislatives-agendas--13d6kr</loc>
+    <loc>https://thegloballens365.vercel.app/article/govt-asked-to-allow-private-wheat-imports--s1wy66</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -507,17 +517,7 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/gta-west-bank-edition-shows-reality-of-life-for-palestinians--1lt30l</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://thegloballens365.vercel.app/article/hackers-breach-us-air-force-flagship-cloud-one-computing-platform--1eiwjz</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/holders-italy-edge-out-czechs-to-reach-davis-cup-final-again--1e1dgb</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -557,22 +557,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/ihc-seeks-govt-reply-on-challenge-to-new-lpg-pricing-policy--xw1dz3</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/india-116-6-at-stumps-on-day-two-after-new-zealand-make-356--zgdp3x</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/india-asks-netflix-to-block-pakistan-s-first-original-series--1r2fvn</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/indian-police-disperse-meta-protest-with-water-cannon--1pmay6</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/indian-police-say-they-rescued-164-foreigners-trafficked-for-cyber-fraud--po4cjb</loc>
+    <loc>https://thegloballens365.vercel.app/article/india-116-6-trails-nz-by-240-runs-at-stumps-on-day-2-of-2nd-test--wbjr33</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -582,7 +577,42 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza--cwtu95</loc>
+    <loc>https://thegloballens365.vercel.app/article/ipswich-and-villa-extend-winless-runs-with-draw--gvml6n</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/israeli-leadership-rivals-to-hold-critical-talks-to-break-election-deadlock--wpxx0b</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/joachim-chuah-wins-cas-int-l-squash-championship--ww8n20</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/john-stamos-pays-tribute-to-mike-love-a-privilege-to-have-loved-someone-enough-t--ph7gey</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/judiciary-s-legacy--1458n6</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/kabayel-makes-quick-work-of-hysa-to-retain-wbc-heavyweight-belt--1ijzct</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/kinnow-exports-begin--t4lqm</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/kinnow-exports-begin-clearance-directives-issued-to-airports-seaports-border-cro--zig305</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -592,22 +622,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/lahore-ranked-world-s-most-polluted-major-city-sargodha-peshawar-also-record-haz--8817bc</loc>
+    <loc>https://thegloballens365.vercel.app/article/lazio-serie-a-title-dream-gains-momentum-with-win-at-torino-inter-beat-genoa--18rsvu</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/limit-for-youth-agriculture-loans-raised-to-rs25m--afob79</loc>
+    <loc>https://thegloballens365.vercel.app/article/longstaff-scores-twice-as-leeds-stay-in-hunt-for-europe--1m07rc</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/loose-talk--l1pq1a</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/love-at-scale--i7kgkr</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -637,7 +662,7 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/migrant-boat-accident-near-spain-kills-14--828c18</loc>
+    <loc>https://thegloballens365.vercel.app/article/mike-love-beach-boys-co-founder-dies-at-85--1dstk5</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -648,11 +673,6 @@
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/millions-of-people-to-see-average-monthly-mortgage-payments-rise-by-100--gnyfcm</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/more-credit-fewer-women--q0ymzv</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -672,12 +692,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/n-courts-ppp-for-smooth-sailing-in-parliament--1c732n</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/nearly-100-labour-mps-including-ministerial-aides-oppose-rosebank-oil-field--elg80c</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/netanyahu-offers-to-rotate-israeli-premiership-with-gadi-eisenkot--56gdau</loc>
+    <loc>https://thegloballens365.vercel.app/article/netanyahu-proposes-rotational-govt-as-he-fights-for-survival--esc6fk</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -692,12 +717,12 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/new-zealand-v-india-second-test-scorecard--130xxn</loc>
+    <loc>https://thegloballens365.vercel.app/article/nhs-boss-warns-of-horrible-spike-in-flu-as-hospital-admissions-surge--1ok5rk</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/nhs-boss-warns-of-horrible-spike-in-flu-as-hospital-admissions-surge--1ok5rk</loc>
+    <loc>https://thegloballens365.vercel.app/article/nicolai-von-dellingshausen-maintains-lead-at-pga-golf-tournament--196pqo</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -727,17 +752,27 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/outdoor-drone-ban-in-punjab-extended-for-another-month--2lvznp</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/pakistan-s-digital-talent-falls-short-of-rising-demand-world-bank--ch5egr</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/pakistan-s-netflix-debut-rattles-india-as-new-delhi-moves-to-block-series--kdt7z8</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/pakistan-shaheens-cruise-into-asia-cup-rising-stars-final-with-five-wicket-win-o--1mnaxs</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/pakistani-drama-dar-e-nijaat-heads-to-saudi-arabia--ttwvxk</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/petrol-price-reduced-by-re1-per-litre-diesel-price-kept-unchanged--l3gq9p</loc>
+    <loc>https://thegloballens365.vercel.app/article/pakistan-still-in-grip-of-measles-amid-decline-in-global-deaths--3vpu7t</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -747,17 +782,22 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/pm-shehbaz-condemns-drone-attack-on-kuwait-that-injured-pakistani-national--cizt7j</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://thegloballens365.vercel.app/article/pochettino-s-man-utd-in-crisis-after-brentford-battering--1cns6b</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/poison-seller-kenneth-law-apologises-in-court-to-the-families-of-his-victims--1yir76</loc>
+    <loc>https://thegloballens365.vercel.app/article/police-officer-set-on-fire-during-albania-protests--efxkdg</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/politicos-join-heads-to-deliberate-on-new-provinces-govt-fazl-standoff--9tuey6</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/ppp-rules-out-blanket-support-for-govt-legislation-says-it-will-assess-bills-on---tcbqzy</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -772,12 +812,7 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/privatisation-drive-gains-momentum--lxjhm9</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/profit-taking-drags-psx-below-178-000--fyv7d4</loc>
+    <loc>https://thegloballens365.vercel.app/article/privatisation-plan--12xk68</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -787,7 +822,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/psx-ends-rollover-week-with-marginal-gains-amid-uncertainties--kx9f8m</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/pta-says-submarine-cable-fault-fixed-internet-services-return-to-normal--1lcir4</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/pupils-to-learn-financial-literacy-and-how-to-spot-misinformation--8ivkt3</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -807,11 +852,6 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/referendum-a-non-starter--1a39mz</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://thegloballens365.vercel.app/article/reform-s-joe-martin-threatens-legal-challenge-after-being-banned-from-speaking-i--en8nu1</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
@@ -822,7 +862,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/revisiting-keynes-in-autumn-2026--2cqdry</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/rivers-overflow-in-peru-and-ecuador-as-powerful-el-ni-o-drenches-region--1vsgxm</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/roads-around-karachi-s-fawara-chowk-closed-due-to-nationalist-party-s-planned-ra--171xxk</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -832,17 +882,22 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10--y5l5rm</loc>
+    <loc>https://thegloballens365.vercel.app/article/sandpapergate--1exf12</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/sbca-assures-builders-of-transparent-speedy-approval-process--g57awy</loc>
+    <loc>https://thegloballens365.vercel.app/article/saudis-strike-sanaa-houthis-target-riyadh--hpzfa7</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/schools-given-emergency-action-plans-for-power-outages-and-extreme-weather--18bu1d</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/selby-williams-and-wilson-progress-at-uk-championship--v9v59d</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -857,16 +912,6 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/sherry-rehman-comments-on-india-s-dar-e-nijaat-debate--12ioq1</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/short-term-inflation-clocks-in-at-9-49pc-driven-by-wheat-flour-prices--nc239l</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://thegloballens365.vercel.app/article/should-i-get-a-flu-vaccine-now--11jcnb</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
@@ -877,7 +922,12 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/spanish-pm-and-rivals-rally-supporters-in-final-pitch-for-votes--6sipgp</loc>
+    <loc>https://thegloballens365.vercel.app/article/six-terrorists-killed-in-operation-in-balochistan-s-basima--18eogq</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century--19njwp</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -897,16 +947,6 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/strong-i-play-rocky-how-to-rob-a-bank-ko-and-more-amazon-mgm-distribution-head-o--5lim00</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/students-passing-university-assessments-in-minutes-using-ai-regulator-warns--v9btw</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
     <loc>https://thegloballens365.vercel.app/article/sudan-s-lost-generation-war-is-stealing-the-childhood-of-millions--pjzr11</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
@@ -917,12 +957,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://thegloballens365.vercel.app/article/t-mobile-offering-free-iphone-18-pro-ipad-and-apple-watch-bundle-for-black-frida--ho731f</loc>
+    <loc>https://thegloballens365.vercel.app/article/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality--1q38sw</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/taiwan-s-local-elections-could-have-big-impact-on-geopolitics-across-the-region--5sgi3h</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/taiwan-s-opposition-fends-off-beijing-critic-to-hold-taipei-mayoralty--17kq8a</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -942,6 +987,11 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/they-just-kept-killing-ex-president-s-murder-trial-to-re-open-memories-of-violen--vqn0nt</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/third-of-young-brits-have-never-had-sex-but-many-are-sexting-and-watching-porn--1e6fa6</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
@@ -957,32 +1007,17 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/trade-deficit-with-nine-states-widens-by-26pc--iwx7g0</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/trump-backed-world-liberty-crypto-token-falls-around-50pc-overnight--v3m791</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/trump-crackdown-shatters-us-hopes-for-guatemalans-displaced-by-climate-crisis--1mnb82</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/trump-says-he-asked-putin-to-pull-back-all-over-europe--odq74u</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/trump-scares-europe-with-spectre-of-nuclear-holocaust--ilde92</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/turkish-officials-destroyed-pro-opposition-tv-channel-owner-tells-bbc--ixtkso</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours--7f5xqp</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -1022,6 +1057,11 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/unrest-fear-grip-hometown-of-ousted-bangladesh-pm-hasina--pwilnt</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/us-attorney-general-dodges-questions-about-nvidia-investigation--2anr67</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
@@ -1053,6 +1093,11 @@
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/watch-man-and-dog-narrowly-escape-powerful-king-tide-in-oregon--1n54o2</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/watch-party--hiha9h</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -1093,36 +1138,6 @@
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/what-are-the-biggest-ai-companies-and-how-much-are-they-worth--a4cqdk</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/what-are-the-end-goals-of-iran-us-negotiations--pqajzr</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/what-are-the-five-pros-and-cons-of-artificial-intelligence--168jd3</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/what-are-the-government-s-options-for-reducing-welfare-spending--81n0un</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/what-are-the-implications-of-afd-s-electoral-rise-for-germany-and-europe--1efp6y</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/what-are-the-new-british-prime-minister-s-biggest-challenges--9zeqlo</loc>
-    <priority>0.7</priority>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://thegloballens365.vercel.app/article/what-are-the-obstacles-to-peace-between-israel-and-lebanon--vr97x4</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
@@ -9292,6 +9307,11 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://thegloballens365.vercel.app/article/yemen-crisis--1p3hf9</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://thegloballens365.vercel.app/article/yemen-escalation--20qq3</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
@@ -10538,6 +10558,11 @@
   </url>
   <url>
     <loc>https://thegloballens365.vercel.app/article/zelenskyy-hopes-democratic-congress-will-bring-more-us-help-for-ukraine--1ie7wc</loc>
+    <priority>0.7</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://thegloballens365.vercel.app/article/zelenskyy-rejects-trump-s-deal-that-makes-ukraine-pay-for-war--1p7tyk</loc>
     <priority>0.7</priority>
     <changefreq>daily</changefreq>
   </url>
