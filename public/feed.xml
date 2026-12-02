@@ -9,7 +9,7 @@
     <description>Global news aggregation — breaking stories, analysis, and reports from around the world</description>
     <language>en-us</language>
     <copyright>2026 The Global Lens 365 — News summaries with attribution. All copyrights belong to respective owners.</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 21:29:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:55:37 GMT</lastBuildDate>
     <atom:link href="https://thegloballens365.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://thegloballens365.vercel.app/images/logo.svg</url>
@@ -402,6 +402,17 @@
     <source url="https://dailytimes.com.pk/1512515/zombeid-marks-bold-new-chapter-for-pakistani-cinema/">Daily Times</source>
   </item>
   <item>
+    <title>‘Zoma,’ Starring Leonie Benesch, to Open the 2027 Berlin Film Festival</title>
+    <link>https://thegloballens365.vercel.app/article/zoma-starring-leonie-benesch-to-open-the-2027-berlin-film-festival--azmwv5</link>
+    <guid isPermaLink="true">https://thegloballens365.vercel.app/article/zoma-starring-leonie-benesch-to-open-the-2027-berlin-film-festival--azmwv5</guid>
+    <description>Barbara Sukowa co-stars in the courtroom drama from director Alireza Golafshan, which will open the 77th Berlinale on Feb.10.</description>
+    <category>shobiz</category>
+    <author>Ali Ahmed</author>
+    <pubDate>Wed, 02 Dec 2026 10:15:00 GMT</pubDate>
+    <enclosure url="https://thegloballens365.vercel.app/images/fallbacks/entertainment.jpg" type="image/jpeg" />
+    <source url="https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/">The Hollywood Reporter</source>
+  </item>
+  <item>
     <title>Zohran Mamdani praises Shamoon Ismail’s music</title>
     <link>https://thegloballens365.vercel.app/article/zohran-mamdani-praises-shamoon-ismail-s-music--gar8qd</link>
     <guid isPermaLink="true">https://thegloballens365.vercel.app/article/zohran-mamdani-praises-shamoon-ismail-s-music--gar8qd</guid>
@@ -554,17 +565,6 @@
     <pubDate>Sat, 11 Jul 2026 11:47:54 GMT</pubDate>
     <enclosure url="https://thegloballens365.vercel.app/images/articles/zimbabweans-return-home-amid-xenophobic-violence-in-south-africa--q304jc.jpg" type="image/jpeg" />
     <source url="https://www.aljazeera.com/video/newsfeed/2026/7/11/zimbabweans-return-home-amid-xenophobic-violence-in-south-africa?traffic_source=rss">Al Jazeera</source>
-  </item>
-  <item>
-    <title>Zimbabwean football star survives gun attack in South Africa</title>
-    <link>https://thegloballens365.vercel.app/article/zimbabwean-football-star-survives-gun-attack-in-south-africa--8bu2om</link>
-    <guid isPermaLink="true">https://thegloballens365.vercel.app/article/zimbabwean-football-star-survives-gun-attack-in-south-africa--8bu2om</guid>
-    <description>South African police say they are investigating a case of attempted murder but that no arrests have been made so far.</description>
-    <category>dunya</category>
-    <author>Sara Khan</author>
-    <pubDate>Tue, 07 Jul 2026 10:48:49 GMT</pubDate>
-    <enclosure url="https://thegloballens365.vercel.app/images/articles/zimbabwean-football-star-survives-gun-attack-in-south-africa--8bu2om.jpg" type="image/jpeg" />
-    <source url="https://www.bbc.co.uk/news/articles/c1my1rvy28do?at_medium=RSS&amp;at_campaign=rss">BBC News</source>
   </item>
   </channel>
 </rss>
