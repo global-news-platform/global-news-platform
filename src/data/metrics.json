@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-19",
-  "totalArticles": 2181,
-  "totalSizeKb": 3184,
+  "date": "2026-12-20",
+  "totalArticles": 2182,
+  "totalSizeKb": 3186,
   "categories": {
     "technology": 47,
     "pakistan": 197,
     "science": 56,
     "shobiz": 205,
-    "khel": 345,
+    "khel": 346,
     "dunya": 948,
     "taleem": 12,
     "karobar": 137,
@@ -21,7 +21,7 @@
     },
     {
       "name": "khel",
-      "count": 345
+      "count": 346
     },
     {
       "name": "shobiz",
