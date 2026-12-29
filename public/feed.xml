@@ -9,7 +9,7 @@
     <description>Global news aggregation — breaking stories, analysis, and reports from around the world</description>
     <language>en-us</language>
     <copyright>2026 The Global Lens 365 — News summaries with attribution. All copyrights belong to respective owners.</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 01:04:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:45:12 GMT</lastBuildDate>
     <atom:link href="https://thegloballens365.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://thegloballens365.vercel.app/images/logo.svg</url>
@@ -369,6 +369,17 @@
     <source url="https://www.bbc.co.uk/news/articles/cwyq7e5d1gko?at_medium=RSS&amp;at_campaign=rss">BBC News</source>
   </item>
   <item>
+    <title>Zong introduces Pakistan’s first 5G Fixed Wireless Access for areas without fibre optic network</title>
+    <link>https://thegloballens365.vercel.app/article/zong-introduces-pakistan-s-first-5g-fixed-wireless-access-for-areas-without-fibr--1fugik</link>
+    <guid isPermaLink="true">https://thegloballens365.vercel.app/article/zong-introduces-pakistan-s-first-5g-fixed-wireless-access-for-areas-without-fibr--1fugik</guid>
+    <description>Zong introduces Pakistan’s first 5G Fixed Wireless Access for areas without fibre optic network</description>
+    <category>karobar</category>
+    <author>Fatima Hussain</author>
+    <pubDate>Tue, 29 Dec 2026 03:08:59 GMT</pubDate>
+    <enclosure url="https://thegloballens365.vercel.app/images/articles/zong-introduces-pakistan-s-first-5g-fixed-wireless-access-for-areas-without-fibr--1fugik.jpg" type="image/jpeg" />
+    <source url="https://www.dawn.com/news/2054527/zong-introduces-pakistans-first-5g-fixed-wireless-access-for-areas-without-fibre-optic-network">Dawn</source>
+  </item>
+  <item>
     <title>‘Zombies 4’ Star Mekonnen “MK” Knife Shares Favorite Moments From Disney’s Worlds Collide Tour, Backstage “Mayhem” and His Message to Fans</title>
     <link>https://thegloballens365.vercel.app/article/zombies-4-star-mekonnen-mk-knife-shares-favorite-moments-from-disney-s-worlds-co--dxua91</link>
     <guid isPermaLink="true">https://thegloballens365.vercel.app/article/zombies-4-star-mekonnen-mk-knife-shares-favorite-moments-from-disney-s-worlds-co--dxua91</guid>
@@ -554,17 +565,6 @@
     <pubDate>Sun, 04 Oct 2026 01:55:46 GMT</pubDate>
     <enclosure url="https://thegloballens365.vercel.app/images/fallbacks/pakistan.jpg" type="image/jpeg" />
     <source url="https://www.aljazeera.com/news/2026/10/4/zimbabweans-struggle-to-rebuild-after-fleeing-xenophobia-in-south-africa?traffic_source=rss">Al Jazeera</source>
-  </item>
-  <item>
-    <title>Zimbabweans return home amid xenophobic violence in South Africa</title>
-    <link>https://thegloballens365.vercel.app/article/zimbabweans-return-home-amid-xenophobic-violence-in-south-africa--q304jc</link>
-    <guid isPermaLink="true">https://thegloballens365.vercel.app/article/zimbabweans-return-home-amid-xenophobic-violence-in-south-africa--q304jc</guid>
-    <description>Zimbabweans return home amid xenophobic violence in South Africa</description>
-    <category>dunya</category>
-    <author>Babar Shah</author>
-    <pubDate>Sat, 11 Jul 2026 11:47:54 GMT</pubDate>
-    <enclosure url="https://thegloballens365.vercel.app/images/articles/zimbabweans-return-home-amid-xenophobic-violence-in-south-africa--q304jc.jpg" type="image/jpeg" />
-    <source url="https://www.aljazeera.com/video/newsfeed/2026/7/11/zimbabweans-return-home-amid-xenophobic-violence-in-south-africa?traffic_source=rss">Al Jazeera</source>
   </item>
   </channel>
 </rss>
