@@ -1,27 +1,27 @@
 {
   "date": "2026-12-30",
-  "totalArticles": 2189,
-  "totalSizeKb": 3197,
+  "totalArticles": 2186,
+  "totalSizeKb": 3194,
   "categories": {
     "shobiz": 214,
-    "dunya": 943,
-    "pakistan": 205,
-    "khel": 345,
+    "dunya": 944,
+    "khel": 346,
+    "karobar": 134,
     "taleem": 13,
     "sehat": 31,
     "technology": 48,
-    "siasat": 198,
-    "karobar": 136,
-    "science": 56
+    "siasat": 199,
+    "pakistan": 200,
+    "science": 57
   },
   "topCategories": [
     {
       "name": "dunya",
-      "count": 943
+      "count": 944
     },
     {
       "name": "khel",
-      "count": 345
+      "count": 346
     },
     {
       "name": "shobiz",
@@ -29,19 +29,19 @@
     },
     {
       "name": "pakistan",
-      "count": 205
+      "count": 200
     },
     {
       "name": "siasat",
-      "count": 198
+      "count": 199
     },
     {
       "name": "karobar",
-      "count": 136
+      "count": 134
     },
     {
       "name": "science",
-      "count": 56
+      "count": 57
     },
     {
       "name": "technology",
